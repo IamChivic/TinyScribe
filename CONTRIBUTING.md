@@ -11,7 +11,7 @@ Thank you for helping improve TinyScribe — a free, privacy-first, offline Spee
 ## Local Development
 
 ### Prerequisites
-- Android Studio with JDK 17+
+- Android Studio with JDK 21+
 - Android SDK (compileSdk / targetSdk 37, minSdk 24)
 - *(Optional, for native TinyASR)* Rust (`rustc`, `cargo-ndk`) and Android NDK — see [`docs/TINYASR_INTEGRATION.md`](docs/TINYASR_INTEGRATION.md)
 
