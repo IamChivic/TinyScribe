@@ -1,0 +1,6 @@
+{
+  "name": "TinyScribe",
+  "description": "Free, offline-first Android speech-to-text app powered by TinyASR architecture with live transcription, audio file import, local recording, editing, model management, and multi-format export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
